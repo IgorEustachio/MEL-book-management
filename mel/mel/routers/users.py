@@ -1,11 +1,11 @@
 from http import HTTPStatus
 
-from FastAPI import APIRouter
+from fastapi import APIRouter
 
-from mel.schemas import UserIn, UserOut
+from mel.schemas import UserOut
 
 router = APIRouter(prefix='/users', tags=['users'])
 
+
 @router.post('/', status_code=HTTPStatus.CREATED, response_model=UserOut)
-def create_user():
-    ...
+def create_user(): ...
