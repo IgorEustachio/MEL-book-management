@@ -8,7 +8,7 @@ app = FastAPI()
 
 @app.get('/', status_code=200, response_model=Message)
 def read_root():
-    return {'message': 'Olá mundo!'}
+    return {'message': 'Hello World!'}
 
 
 app.include_router(users.router)
